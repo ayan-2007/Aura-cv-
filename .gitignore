@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MediaPipe models (downloaded automatically on first run)
+models/
+*.part
+
+# Generated output: screenshots, recordings, self-test sheets
+captures/
+
+# Local per-machine settings (camera choice, high scores)
+aura_settings.json
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
